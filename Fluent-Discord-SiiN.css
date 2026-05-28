@@ -883,7 +883,7 @@
 
 .theme-dark .thin_d125d2::-webkit-scrollbar,
 .theme-dark .thin__99f8c::-webkit-scrollbar {
-  width: 18px;
+  width: 12px;
 }
 .theme-dark .thin_d125d2::-webkit-scrollbar-thumb,
 .theme-dark .thin__99f8c::-webkit-scrollbar-thumb {
@@ -891,7 +891,7 @@
 }
 
 .theme-dark .auto_d125d2::-webkit-scrollbar {
-  width: 18px;
+  width: 12px;
 }
 .theme-dark .auto_d125d2::-webkit-scrollbar-track {
   margin-bottom: 8px;
@@ -914,6 +914,25 @@
   border-width: 2px;
 }
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442);
+}
+
+
+/* SiiN: channel list scrollbar width */
+.theme-dark .content_d125d2::-webkit-scrollbar {
+  width: 12px;
+}
+.theme-dark .content_d125d2::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442);
+}
+
+/* SiiN: fallback for sidebar/channel list scrollbars */
+.theme-dark .sidebarList__5e434 ::-webkit-scrollbar,
+.theme-dark .container__2637a ::-webkit-scrollbar {
+  width: 12px;
+}
+.theme-dark .sidebarList__5e434 ::-webkit-scrollbar-thumb,
+.theme-dark .container__2637a ::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.5442);
 }
 
