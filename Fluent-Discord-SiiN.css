@@ -920,7 +920,7 @@
 
 /* SiiN: channel list scrollbar width */
 .theme-dark .content_d125d2::-webkit-scrollbar {
-  width: 12px;
+  width: 8px;
 }
 .theme-dark .content_d125d2::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.5442);
@@ -929,7 +929,7 @@
 /* SiiN: fallback for sidebar/channel list scrollbars */
 .theme-dark .sidebarList__5e434 ::-webkit-scrollbar,
 .theme-dark .container__2637a ::-webkit-scrollbar {
-  width: 12px;
+  width: 8px;
 }
 .theme-dark .sidebarList__5e434 ::-webkit-scrollbar-thumb,
 .theme-dark .container__2637a ::-webkit-scrollbar-thumb {
