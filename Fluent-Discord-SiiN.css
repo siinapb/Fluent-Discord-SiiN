@@ -8790,7 +8790,7 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 }
 
 /* SIIN FINAL SCROLLBAR FIX
-   Everything stays 18px, EXCEPT the far-left server/guild list is forced thinner. */
+   Everything stays 18px, EXCEPT the far-left server/guild list is forced to 6px. */
 .theme-dark,
 .theme-dark * {
   scrollbar-width: auto !important;
@@ -8845,8 +8845,8 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 .theme-dark .scroller_ef3116 *::-webkit-scrollbar,
 .theme-dark .guilds__5e434::-webkit-scrollbar,
 .theme-dark .guilds__5e434 *::-webkit-scrollbar {
-  width: 8px !important;
-  height: 8px !important;
+  width: 6px !important;
+  height: 6px !important;
 }
 
 .theme-dark nav[aria-label="Servers"]::-webkit-scrollbar-thumb,
