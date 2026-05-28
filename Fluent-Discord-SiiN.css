@@ -8867,3 +8867,60 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
   border-radius: 999px !important;
   background-color: rgba(255, 255, 255, 0.5442) !important;
 }
+
+
+/* SIIN SERVER LIST ORIGINAL BEHAVIOR
+   Hide the far-left server/guild scrollbar like the original theme. */
+.theme-dark nav[aria-label="Servers"],
+.theme-dark nav[aria-label="Servers"] *,
+.theme-dark [aria-label="Servers"],
+.theme-dark [aria-label="Servers"] *,
+.theme-dark [data-list-id="guildsnav"],
+.theme-dark [data-list-id="guildsnav"] *,
+.theme-dark .wrapper_ef3116,
+.theme-dark .wrapper_ef3116 *,
+.theme-dark .tree_ef3116,
+.theme-dark .tree_ef3116 *,
+.theme-dark .scroller_ef3116,
+.theme-dark .scroller_ef3116 *,
+.theme-dark .guilds__5e434,
+.theme-dark .guilds__5e434 * {
+  scrollbar-width: none !important;
+}
+
+.theme-dark nav[aria-label="Servers"]::-webkit-scrollbar,
+.theme-dark nav[aria-label="Servers"] *::-webkit-scrollbar,
+.theme-dark [aria-label="Servers"]::-webkit-scrollbar,
+.theme-dark [aria-label="Servers"] *::-webkit-scrollbar,
+.theme-dark [data-list-id="guildsnav"]::-webkit-scrollbar,
+.theme-dark [data-list-id="guildsnav"] *::-webkit-scrollbar,
+.theme-dark .wrapper_ef3116::-webkit-scrollbar,
+.theme-dark .wrapper_ef3116 *::-webkit-scrollbar,
+.theme-dark .tree_ef3116::-webkit-scrollbar,
+.theme-dark .tree_ef3116 *::-webkit-scrollbar,
+.theme-dark .scroller_ef3116::-webkit-scrollbar,
+.theme-dark .scroller_ef3116 *::-webkit-scrollbar,
+.theme-dark .guilds__5e434::-webkit-scrollbar,
+.theme-dark .guilds__5e434 *::-webkit-scrollbar {
+  width: 0 !important;
+  height: 0 !important;
+  display: none !important;
+}
+
+.theme-dark nav[aria-label="Servers"]::-webkit-scrollbar-thumb,
+.theme-dark nav[aria-label="Servers"] *::-webkit-scrollbar-thumb,
+.theme-dark [aria-label="Servers"]::-webkit-scrollbar-thumb,
+.theme-dark [aria-label="Servers"] *::-webkit-scrollbar-thumb,
+.theme-dark [data-list-id="guildsnav"]::-webkit-scrollbar-thumb,
+.theme-dark [data-list-id="guildsnav"] *::-webkit-scrollbar-thumb,
+.theme-dark .wrapper_ef3116::-webkit-scrollbar-thumb,
+.theme-dark .wrapper_ef3116 *::-webkit-scrollbar-thumb,
+.theme-dark .tree_ef3116::-webkit-scrollbar-thumb,
+.theme-dark .tree_ef3116 *::-webkit-scrollbar-thumb,
+.theme-dark .scroller_ef3116::-webkit-scrollbar-thumb,
+.theme-dark .scroller_ef3116 *::-webkit-scrollbar-thumb,
+.theme-dark .guilds__5e434::-webkit-scrollbar-thumb,
+.theme-dark .guilds__5e434 *::-webkit-scrollbar-thumb {
+  background: transparent !important;
+  border: 0 !important;
+}
