@@ -8788,3 +8788,42 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 .theme-dark *::-webkit-scrollbar-thumb:hover {
   background-color: rgba(255, 255, 255, 0.65) !important;
 }
+
+
+/* SIIN override: keep all scrollbars 18px, but make the far-left server/guild bar thinner. */
+.theme-dark .guilds__5e434,
+.theme-dark .guilds__5e434 *,
+.theme-dark .wrapper_ef3116,
+.theme-dark .wrapper_ef3116 *,
+.theme-dark .tree_ef3116,
+.theme-dark .tree_ef3116 *,
+.theme-dark [data-list-id="guildsnav"],
+.theme-dark [data-list-id="guildsnav"] * {
+  scrollbar-width: thin !important;
+}
+
+.theme-dark .guilds__5e434::-webkit-scrollbar,
+.theme-dark .guilds__5e434 *::-webkit-scrollbar,
+.theme-dark .wrapper_ef3116::-webkit-scrollbar,
+.theme-dark .wrapper_ef3116 *::-webkit-scrollbar,
+.theme-dark .tree_ef3116::-webkit-scrollbar,
+.theme-dark .tree_ef3116 *::-webkit-scrollbar,
+.theme-dark [data-list-id="guildsnav"]::-webkit-scrollbar,
+.theme-dark [data-list-id="guildsnav"] *::-webkit-scrollbar {
+  width: 8px !important;
+  height: 8px !important;
+}
+
+.theme-dark .guilds__5e434::-webkit-scrollbar-thumb,
+.theme-dark .guilds__5e434 *::-webkit-scrollbar-thumb,
+.theme-dark .wrapper_ef3116::-webkit-scrollbar-thumb,
+.theme-dark .wrapper_ef3116 *::-webkit-scrollbar-thumb,
+.theme-dark .tree_ef3116::-webkit-scrollbar-thumb,
+.theme-dark .tree_ef3116 *::-webkit-scrollbar-thumb,
+.theme-dark [data-list-id="guildsnav"]::-webkit-scrollbar-thumb,
+.theme-dark [data-list-id="guildsnav"] *::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442) !important;
+  background-clip: border-box !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+}
