@@ -883,7 +883,7 @@
 
 .theme-dark .thin_d125d2::-webkit-scrollbar,
 .theme-dark .thin__99f8c::-webkit-scrollbar {
-  width: 12px;
+  width: 18px;
 }
 .theme-dark .thin_d125d2::-webkit-scrollbar-thumb,
 .theme-dark .thin__99f8c::-webkit-scrollbar-thumb {
@@ -891,7 +891,7 @@
 }
 
 .theme-dark .auto_d125d2::-webkit-scrollbar {
-  width: 12px;
+  width: 18px;
 }
 .theme-dark .auto_d125d2::-webkit-scrollbar-track {
   margin-bottom: 8px;
@@ -908,31 +908,12 @@
 }
 
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar {
-  width: 6px;
+  width: 18px;
 }
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar-track, .theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb {
   border-width: 2px;
 }
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.5442);
-}
-
-
-/* SiiN: channel list scrollbar width */
-.theme-dark .content_d125d2::-webkit-scrollbar {
-  width: 12px;
-}
-.theme-dark .content_d125d2::-webkit-scrollbar-thumb {
-  background-color: rgba(255, 255, 255, 0.5442);
-}
-
-/* SiiN: fallback for sidebar/channel list scrollbars */
-.theme-dark .sidebarList__5e434 ::-webkit-scrollbar,
-.theme-dark .container__2637a ::-webkit-scrollbar {
-  width: 12px;
-}
-.theme-dark .sidebarList__5e434 ::-webkit-scrollbar-thumb,
-.theme-dark .container__2637a ::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.5442);
 }
 
@@ -8708,4 +8689,39 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 }
 .theme-dark .vc-ranb-button.button__201d5 .contents__201d5:active {
   background-color: rgba(255, 255, 255, 0.0419);
+}
+
+
+/* SiiN GLOBAL SCROLLBAR OVERRIDE - keep this at the VERY bottom */
+.theme-dark,
+.theme-dark * {
+  scrollbar-width: auto !important;
+  scrollbar-color: rgba(255, 255, 255, 0.5442) transparent !important;
+}
+
+.theme-dark *::-webkit-scrollbar,
+.theme-dark *::-webkit-scrollbar:vertical {
+  width: 18px !important;
+}
+
+.theme-dark *::-webkit-scrollbar:horizontal {
+  height: 18px !important;
+}
+
+.theme-dark *::-webkit-scrollbar-track,
+.theme-dark *::-webkit-scrollbar-corner {
+  background: transparent !important;
+  border: 0 !important;
+}
+
+.theme-dark *::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442) !important;
+  background-clip: border-box !important;
+  border: 0 !important;
+  border-radius: 999px !important;
+  min-height: 40px !important;
+}
+
+.theme-dark *::-webkit-scrollbar-thumb:hover {
+  background-color: rgba(255, 255, 255, 0.7) !important;
 }
