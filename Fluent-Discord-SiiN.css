@@ -908,7 +908,7 @@
 }
 
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar {
-  width: 18px;
+  width: 6px;
 }
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar-track, .theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb {
   border-width: 2px;
@@ -8691,29 +8691,92 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
   background-color: rgba(255, 255, 255, 0.0419);
 }
 
-
-/* SiiN GLOBAL SCROLLBAR OVERRIDE - keep this at the VERY bottom */
+/* ===== SiiN forced scrollbar width override ===== */
+/* This has to be at the VERY bottom of the file. It fixes Discord areas that use scrollbar-width: thin. */
+:root,
 .theme-dark,
 .theme-dark * {
   scrollbar-width: auto !important;
   scrollbar-color: rgba(255, 255, 255, 0.5442) transparent !important;
 }
 
-.theme-dark *::-webkit-scrollbar,
-.theme-dark *::-webkit-scrollbar:vertical {
+/* Direct Discord scrollbar classes from this theme */
+.theme-dark .thin_d125d2::-webkit-scrollbar,
+.theme-dark .thin__99f8c::-webkit-scrollbar,
+.theme-dark .auto_d125d2::-webkit-scrollbar,
+.theme-dark .scrollableContainer__74017::-webkit-scrollbar,
+.theme-dark .scrollbarGhostHairline__506b3::-webkit-scrollbar,
+.theme-dark .content_d125d2::-webkit-scrollbar,
+.theme-dark .sidebarList__5e434::-webkit-scrollbar,
+.theme-dark .container__2637a::-webkit-scrollbar,
+.theme-dark .messagesWrapper__36d07::-webkit-scrollbar,
+.theme-dark .scroller__36d07::-webkit-scrollbar,
+.theme-dark .scrollerInner__36d07::-webkit-scrollbar,
+.theme-dark .chatContent_f75fb0::-webkit-scrollbar,
+.theme-dark .chat_f75fb0::-webkit-scrollbar,
+.theme-dark .membersWrap_c8ffbb::-webkit-scrollbar,
+.theme-dark .members_c8ffbb::-webkit-scrollbar,
+.theme-dark .peopleColumn__133bf::-webkit-scrollbar,
+.theme-dark .sidebarList__5e434 *::-webkit-scrollbar,
+.theme-dark .container__2637a *::-webkit-scrollbar,
+.theme-dark *[class*="thin"]::-webkit-scrollbar,
+.theme-dark *[class*="auto"]::-webkit-scrollbar,
+.theme-dark *[class*="scroller"]::-webkit-scrollbar,
+.theme-dark *[class*="Scroller"]::-webkit-scrollbar,
+.theme-dark *[class*="scrollable"]::-webkit-scrollbar,
+.theme-dark *[class*="Scroll"]::-webkit-scrollbar,
+.theme-dark *::-webkit-scrollbar {
   width: 18px !important;
-}
-
-.theme-dark *::-webkit-scrollbar:horizontal {
   height: 18px !important;
 }
 
+.theme-dark .thin_d125d2::-webkit-scrollbar-track,
+.theme-dark .thin__99f8c::-webkit-scrollbar-track,
+.theme-dark .auto_d125d2::-webkit-scrollbar-track,
+.theme-dark .scrollableContainer__74017::-webkit-scrollbar-track,
+.theme-dark .scrollbarGhostHairline__506b3::-webkit-scrollbar-track,
+.theme-dark .content_d125d2::-webkit-scrollbar-track,
+.theme-dark .sidebarList__5e434::-webkit-scrollbar-track,
+.theme-dark .container__2637a::-webkit-scrollbar-track,
+.theme-dark .messagesWrapper__36d07::-webkit-scrollbar-track,
+.theme-dark .scroller__36d07::-webkit-scrollbar-track,
+.theme-dark .scrollerInner__36d07::-webkit-scrollbar-track,
+.theme-dark .chatContent_f75fb0::-webkit-scrollbar-track,
+.theme-dark .chat_f75fb0::-webkit-scrollbar-track,
+.theme-dark .membersWrap_c8ffbb::-webkit-scrollbar-track,
+.theme-dark .members_c8ffbb::-webkit-scrollbar-track,
+.theme-dark .peopleColumn__133bf::-webkit-scrollbar-track,
 .theme-dark *::-webkit-scrollbar-track,
 .theme-dark *::-webkit-scrollbar-corner {
   background: transparent !important;
   border: 0 !important;
+  margin: 0 !important;
 }
 
+.theme-dark .thin_d125d2::-webkit-scrollbar-thumb,
+.theme-dark .thin__99f8c::-webkit-scrollbar-thumb,
+.theme-dark .auto_d125d2::-webkit-scrollbar-thumb,
+.theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb,
+.theme-dark .scrollbarGhostHairline__506b3::-webkit-scrollbar-thumb,
+.theme-dark .content_d125d2::-webkit-scrollbar-thumb,
+.theme-dark .sidebarList__5e434::-webkit-scrollbar-thumb,
+.theme-dark .container__2637a::-webkit-scrollbar-thumb,
+.theme-dark .messagesWrapper__36d07::-webkit-scrollbar-thumb,
+.theme-dark .scroller__36d07::-webkit-scrollbar-thumb,
+.theme-dark .scrollerInner__36d07::-webkit-scrollbar-thumb,
+.theme-dark .chatContent_f75fb0::-webkit-scrollbar-thumb,
+.theme-dark .chat_f75fb0::-webkit-scrollbar-thumb,
+.theme-dark .membersWrap_c8ffbb::-webkit-scrollbar-thumb,
+.theme-dark .members_c8ffbb::-webkit-scrollbar-thumb,
+.theme-dark .peopleColumn__133bf::-webkit-scrollbar-thumb,
+.theme-dark .sidebarList__5e434 *::-webkit-scrollbar-thumb,
+.theme-dark .container__2637a *::-webkit-scrollbar-thumb,
+.theme-dark *[class*="thin"]::-webkit-scrollbar-thumb,
+.theme-dark *[class*="auto"]::-webkit-scrollbar-thumb,
+.theme-dark *[class*="scroller"]::-webkit-scrollbar-thumb,
+.theme-dark *[class*="Scroller"]::-webkit-scrollbar-thumb,
+.theme-dark *[class*="scrollable"]::-webkit-scrollbar-thumb,
+.theme-dark *[class*="Scroll"]::-webkit-scrollbar-thumb,
 .theme-dark *::-webkit-scrollbar-thumb {
   background-color: rgba(255, 255, 255, 0.5442) !important;
   background-clip: border-box !important;
@@ -8723,5 +8786,5 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 }
 
 .theme-dark *::-webkit-scrollbar-thumb:hover {
-  background-color: rgba(255, 255, 255, 0.7) !important;
+  background-color: rgba(255, 255, 255, 0.65) !important;
 }
