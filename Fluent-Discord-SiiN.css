@@ -883,7 +883,7 @@
 
 .theme-dark .thin_d125d2::-webkit-scrollbar,
 .theme-dark .thin__99f8c::-webkit-scrollbar {
-  width: 14px;
+  width: 18px;
 }
 .theme-dark .thin_d125d2::-webkit-scrollbar-thumb,
 .theme-dark .thin__99f8c::-webkit-scrollbar-thumb {
@@ -891,7 +891,7 @@
 }
 
 .theme-dark .auto_d125d2::-webkit-scrollbar {
-  width: 14px;
+  width: 18px;
 }
 .theme-dark .auto_d125d2::-webkit-scrollbar-track {
   margin-bottom: 8px;
@@ -908,7 +908,7 @@
 }
 
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar {
-  width: 14px;
+  width: 18px;
 }
 .theme-dark .scrollableContainer__74017::-webkit-scrollbar-track, .theme-dark .scrollableContainer__74017::-webkit-scrollbar-thumb {
   border-width: 2px;
@@ -8693,7 +8693,7 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
   background-color: rgba(255, 255, 255, 0.0419);
 }
 
-/* SiiN: FORCE 14px channel/sidebar scrollbar
+/* SiiN: FORCE 18px channel/sidebar scrollbar
    This targets Discord's actual channel-list scroller classes and removes the fat thumb border. */
 .theme-dark .sidebarList__5e434 .scrollerBase_d125d2::-webkit-scrollbar,
 .theme-dark .sidebarList__5e434 .auto_d125d2::-webkit-scrollbar,
@@ -8702,7 +8702,7 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 .theme-dark .container__2637a .auto_d125d2::-webkit-scrollbar,
 .theme-dark .container__2637a .thin_d125d2::-webkit-scrollbar,
 .theme-dark .content_d125d2::-webkit-scrollbar {
-  width: 14px !important;
+  width: 18px !important;
 }
 
 .theme-dark .sidebarList__5e434 .scrollerBase_d125d2::-webkit-scrollbar-track,
