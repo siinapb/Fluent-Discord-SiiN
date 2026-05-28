@@ -480,7 +480,7 @@
   box-shadow: none;
 }
 .theme-dark .menu_c1e9c4 .button_f563df .icon_f563df {
-  width: 12px;
+  width: 18px;
   height: 18px;
 }
 
@@ -593,7 +593,7 @@
 
 .theme-dark .checkboxWrapper_f525d3 .input_f525d3,
 .theme-dark .checkboxWrapper_f525d3 .box_f525d3 {
-  width: 12px;
+  width: 18px;
   height: 18px;
   position: relative;
   background-color: rgba(0, 0, 0, 0.1);
@@ -633,7 +633,7 @@
 }
 
 .theme-dark .menu_c1e9c4 .item_c1e9c4[role=menuitemcheckbox] .iconContainer_c1e9c4 {
-  width: 12px;
+  width: 18px;
   height: 18px;
   position: relative;
   background-color: rgba(0, 0, 0, 0.1);
@@ -801,7 +801,7 @@
   border-radius: 2px;
 }
 .slider_a562c8 .grabber_a562c8 {
-  width: 12px;
+  width: 18px;
   height: 18px;
   margin-top: -11px;
   margin-left: -9px;
@@ -811,12 +811,12 @@
   box-sizing: border-box;
 }
 .slider_a562c8 .grabber_a562c8:hover {
-  width: 12px;
+  width: 18px;
   height: 18px;
   border: 3px solid #454545;
 }
 .slider_a562c8 .grabber_a562c8:active {
-  width: 12px;
+  width: 18px;
   height: 18px;
   border: 5px solid #454545;
 }
@@ -918,6 +918,23 @@
 }
 
 
+/* SiiN: channel list scrollbar width */
+.theme-dark .content_d125d2::-webkit-scrollbar {
+  width: 18px;
+}
+.theme-dark .content_d125d2::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442);
+}
+
+/* SiiN: fallback for sidebar/channel list scrollbars */
+.theme-dark .sidebarList__5e434 ::-webkit-scrollbar,
+.theme-dark .container__2637a ::-webkit-scrollbar {
+  width: 18px;
+}
+.theme-dark .sidebarList__5e434 ::-webkit-scrollbar-thumb,
+.theme-dark .container__2637a ::-webkit-scrollbar-thumb {
+  background-color: rgba(255, 255, 255, 0.5442);
+}
 
 .theme-dark .bar_c38106 .title_c38106 {
   justify-content: flex-start;
@@ -2933,7 +2950,7 @@ html[lang^=en-].theme-dark .wrapper_f7ecac .button_f7ecac[aria-label] svg {
   background-color: rgba(255, 255, 255, 0.0837) !important;
 }
 .theme-dark .circleIconButton__5bc7e[aria-label] svg {
-  width: 12px;
+  width: 18px;
   height: 18px;
 }
 .theme-dark .guildsError_e8d03f {
@@ -2983,7 +3000,7 @@ html[lang^=en-].theme-dark .wrapper_f7ecac .button_f7ecac[aria-label] svg {
   gap: 1px;
 }
 .theme-dark .folderPreviewGuildIcon__48112 {
-  width: 12px;
+  width: 18px;
   height: 18px;
   border-radius: 50% !important;
 }
@@ -8215,7 +8232,7 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f.cursorPointer_B3u
   color: rgba(var(--fluent-text-on-accent-color), 100%);
 }
 .theme-dark #cui-toolbar-container .iconWrapper__9293f svg {
-  width: 12px;
+  width: 18px;
   display: block;
 }
 
@@ -8691,40 +8708,4 @@ html[lang^=en-].theme-dark .toolbar__9293f .iconWrapper__9293f[aria-label="Keywo
 }
 .theme-dark .vc-ranb-button.button__201d5 .contents__201d5:active {
   background-color: rgba(255, 255, 255, 0.0419);
-}
-
-/* SiiN: FORCE 18px channel/sidebar scrollbar
-   This targets Discord's actual channel-list scroller classes and removes the fat thumb border. */
-.theme-dark .sidebarList__5e434 .scrollerBase_d125d2::-webkit-scrollbar,
-.theme-dark .sidebarList__5e434 .auto_d125d2::-webkit-scrollbar,
-.theme-dark .sidebarList__5e434 .thin_d125d2::-webkit-scrollbar,
-.theme-dark .container__2637a .scrollerBase_d125d2::-webkit-scrollbar,
-.theme-dark .container__2637a .auto_d125d2::-webkit-scrollbar,
-.theme-dark .container__2637a .thin_d125d2::-webkit-scrollbar,
-.theme-dark .content_d125d2::-webkit-scrollbar {
-  width: 18px !important;
-}
-
-.theme-dark .sidebarList__5e434 .scrollerBase_d125d2::-webkit-scrollbar-track,
-.theme-dark .sidebarList__5e434 .auto_d125d2::-webkit-scrollbar-track,
-.theme-dark .sidebarList__5e434 .thin_d125d2::-webkit-scrollbar-track,
-.theme-dark .container__2637a .scrollerBase_d125d2::-webkit-scrollbar-track,
-.theme-dark .container__2637a .auto_d125d2::-webkit-scrollbar-track,
-.theme-dark .container__2637a .thin_d125d2::-webkit-scrollbar-track,
-.theme-dark .content_d125d2::-webkit-scrollbar-track {
-  background: transparent !important;
-  margin: 0 !important;
-}
-
-.theme-dark .sidebarList__5e434 .scrollerBase_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .sidebarList__5e434 .auto_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .sidebarList__5e434 .thin_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .container__2637a .scrollerBase_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .container__2637a .auto_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .container__2637a .thin_d125d2::-webkit-scrollbar-thumb,
-.theme-dark .content_d125d2::-webkit-scrollbar-thumb {
-  border: 0 !important;
-  background-clip: border-box !important;
-  background-color: rgba(255, 255, 255, 0.5442) !important;
-  border-radius: 999px !important;
 }
